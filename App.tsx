@@ -1,11 +1,11 @@
 
 import React, { useState, useEffect } from 'react';
-import Header from './components/Header';
-import Hero from './components/Hero';
-import Services from './components/Services';
-import Process from './components/Process';
-import Contact from './components/Contact';
-import Footer from './components/Footer';
+import Header from './Header';
+import Hero from './Hero';
+import Services from './Services';
+import Process from './Process';
+import Contact from './Contact';
+import Footer from './Footer';
 
 const App: React.FC = () => {
   const [activeSection, setActiveSection] = useState('home');
